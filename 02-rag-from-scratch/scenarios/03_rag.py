@@ -17,6 +17,9 @@ import csv
 # Load the built-in tool for reading and writing JSON, used to load the chunks.
 import json
 
+# Load the built-in tool for file names, used to build the results file name from the question file name.
+import os
+
 # Load the tool that reads secret values from the .env file.
 # Why: keeps the API key out of the code, same as the earlier scripts.
 from dotenv import load_dotenv
@@ -50,10 +53,17 @@ EMBED_PRICE = 0.10
 # Why 3: enough to cover a multi-document answer, small enough to keep the prompt short.
 TOP_K = 3
 
-# Paths relative to the project folder, where we run the script from.
+# Path to the chunks made by rag/chunk_and_embed.py.
 CHUNKS_PATH = "rag/chunks.json"
-GOLDEN_SET_PATH = "eval/golden_set.csv"
-RESULTS_PATH = "eval/results_rag.csv"
+
+# The question file to use. Pass a different file as an option, for example:
+#   python scenarios/03_rag.py eval/golden_set_hard.csv
+# If no option is given, the default is the original golden set.
+GOLDEN_SET_PATH = sys.argv[1] if len(sys.argv) > 1 else "eval/golden_set.csv"
+
+# Name of the results file, made from the question file name.
+# Why: golden_set.csv gives results_rag.csv, and golden_set_hard.csv gives results_rag_hard.csv.
+RESULTS_PATH = "eval/" + os.path.basename(GOLDEN_SET_PATH).replace("golden_set", "results_rag")
 
 # Limit on how long each answer can be.
 MAX_ANSWER_TOKENS = 500

@@ -1,0 +1,11 @@
+id,question,expected_answer,source_doc,question_type
+h01,"I'm visiting our Lyon site next month. What's the most I can spend on a room for a night?","€149 per night, including VAT, not including breakfast.",travel-policy.md,direct
+h02,"How much food money do I get in a day when I'm working in Germany?","€28 per day. The daily limit covers breakfast, lunch and dinner together.",expenses-policy.md,direct
+h03,"A supplier sent us a bill for €8,400 with tax included. Who has to sign off on paying it?","Two approvals: the cost centre owner and the Finance Controller.",invoice-approval.md,direct
+h04,"I work from my flat a couple of days a week. Does the company help pay for my broadband?","€35 per month.",remote-work.md,direct
+h05,"How frequently do I have to come up with a new secret word for logging in?","Every 100 days.",it-security-and-passwords.md,direct
+h06,"If I don't use all my time off this year, can I keep some for next year, and when do they expire?","Yes, up to 6 days, if the line manager agreed in the November planning meeting. The carried-over days must be used by 31 March.",leave-and-holidays.md,buried
+h07,"I'm sending you to the Paris office. Forget the room for a moment: how much can I spend on food in one day there?","€37.50 per day, covering breakfast, lunch and dinner together.",expenses-policy.md,similar_wording
+h08,"If I stay one night in Paris and spend a full day on food, what's the most the company will cover, counting the room too?","€210.50: €173 for the room plus €37.50 for food.",travel-policy.md; expenses-policy.md,multi_doc
+h09,"Does the company pay for a gym membership?","Not in the documents",,not_in_docs
+h10,"Does the company help pay for childcare costs?","Not in the documents",,not_in_docs

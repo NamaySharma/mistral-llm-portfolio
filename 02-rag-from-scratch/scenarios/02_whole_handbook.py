@@ -16,6 +16,9 @@ sys.stdout.reconfigure(encoding="utf-8")
 # Why: the golden set and the results are both CSV files.
 import csv
 
+# Load the built-in tool for file names, used to build the results file name from the question file name.
+import os
+
 # Load the built-in tool that finds files matching a pattern, such as every .md file in docs/.
 # Why: we need all 18 handbook documents without typing each file name.
 import glob
@@ -46,9 +49,17 @@ MODEL_NAME = "mistral-small-latest"
 INPUT_PRICE_PER_MILLION = 0.15
 OUTPUT_PRICE_PER_MILLION = 0.60
 
-# Paths relative to the project folder, where we run the script from.
-GOLDEN_SET_PATH = "eval/golden_set.csv"
-RESULTS_PATH = "eval/results_whole_handbook.csv"
+# The question file to use. Pass a different file as an option, for example:
+#   python scenarios/02_whole_handbook.py eval/golden_set_hard.csv
+# Why: lets the same script run on the easy set and the hard set without copying the script.
+# If no option is given, the default is the original golden set.
+GOLDEN_SET_PATH = sys.argv[1] if len(sys.argv) > 1 else "eval/golden_set.csv"
+
+# Name of the results file, made from the question file name.
+# Why: golden_set.csv gives results_whole_handbook.csv, and golden_set_hard.csv gives results_whole_handbook_hard.csv.
+RESULTS_PATH = "eval/" + os.path.basename(GOLDEN_SET_PATH).replace("golden_set", "results_whole_handbook")
+
+# Folder of handbook documents.
 DOCS_PATTERN = "docs/*.md"
 
 # Limit on how long each answer can be.

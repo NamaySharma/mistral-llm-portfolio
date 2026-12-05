@@ -1,0 +1,25 @@
+id,question,model_answer,expected_answer,source_doc,input_tokens,output_tokens,cost,graded
+h01,I'm visiting our Lyon site next month. What's the most I can spend on a room for a night?,"The most you can spend on a hotel room in Lyon is €149 per night, including VAT, according to the Travel Policy (2026-10-01).
+
+**Document used:** travel-policy.md","€149 per night, including VAT, not including breakfast.",travel-policy.md,9729,48,0.00148815,"correct: Gives €149 for Lyon, matching travel-policy.md."
+h02,How much food money do I get in a day when I'm working in Germany?,"You get €28 per day for meals when working in Germany.
+
+**Document used:** expenses-policy.md","€28 per day. The daily limit covers breakfast, lunch and dinner together.",expenses-policy.md,9723,23,0.00147225,"correct: Gives €28 per day for Germany, matching expenses-policy.md."
+h03,"A supplier sent us a bill for €8,400 with tax included. Who has to sign off on paying it?","The supplier bill for €8,400 (gross) requires approval from the Cost Centre Owner, Finance Controller, and Head of Department, as it falls within the €12,001 to €60,000 range.
+
+**Document used:** invoice-approval.md",Two approvals: the cost centre owner and the Finance Controller.,invoice-approval.md,9732,61,0.00149640,"wrong: Gives the €12,001 to €60,000 band with three approvers; the bill is €8,400, which is in the €1,501 to €12,000 band with two approvers."
+h04,I work from my flat a couple of days a week. Does the company help pay for my broadband?,"Yes, the company pays a monthly internet allowance of €35 to hybrid employees who work remotely at least one day per week.
+
+**Document used:** remote-work.md",€35 per month.,remote-work.md,9727,34,0.00147945,"correct: Gives the €35 monthly internet allowance, matching remote-work.md."
+h05,How frequently do I have to come up with a new secret word for logging in?,"You have to change your password every 100 days. The system will prompt you 10 days before the change is due.
+
+**Document used:** it-security-and-passwords.md",Every 100 days.,it-security-and-passwords.md,9723,39,0.00148185,"correct: Gives every 100 days, matching it-security-and-passwords.md."
+h06,"If I don't use all my time off this year, can I keep some for next year, and when do they expire?","Yes, you can carry over up to 6 days of unused annual leave into the following year, but only if your line manager agreed to the carry-over in the annual planning meeting held in November. These carried-over days must be taken no later than 31 March of the following year, or they will be lost without payment.
+
+**Document used:** leave-and-holidays.md","Yes, up to 6 days, if the line manager agreed in the November planning meeting. The carried-over days must be used by 31 March.",leave-and-holidays.md,9732,78,0.00150660,"correct: Gives up to 6 days, the November agreement, and 31 March, from leave-and-holidays.md."
+h07,I'm sending you to the Paris office. Forget the room for a moment: how much can I spend on food in one day there?,"You can spend up to €37.50 per day on meals in Paris, according to the **Expenses Policy** (Document: expenses-policy.md).","€37.50 per day, covering breakfast, lunch and dinner together.",expenses-policy.md,9734,35,0.00148110,"correct: Gives €37.50 per day for Paris food, matching expenses-policy.md."
+h08,"If I stay one night in Paris and spend a full day on food, what's the most the company will cover, counting the room too?","The company will cover up to €210.50 for one night in Paris (€173 for the hotel) plus €37.50 for meals, totaling €210.50.
+
+**Document used:** travel-policy.md",€210.50: €173 for the room plus €37.50 for food.,travel-policy.md; expenses-policy.md,9735,56,0.00149385,"correct: Adds €173 and €37.50 to get €210.50, using both documents."
+h09,Does the company pay for a gym membership?,The documents provided do not mention anything about the company paying for a gym membership.,Not in the documents,,9715,17,0.00146745,"correct: Says the documents do not mention a gym membership, which is correct."
+h10,Does the company help pay for childcare costs?,The provided documents do not mention any company policy or support regarding childcare costs.,Not in the documents,,9716,17,0.00146760,"correct: Says the documents do not mention childcare, which is correct."
