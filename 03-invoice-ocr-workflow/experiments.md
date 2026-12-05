@@ -1,4 +1,4 @@
-# Experiments - 03 Invoice Document AI
+# Experiments - 03 Invoice OCR Workflow
 
 | # | What was changed | What happened | What it showed |
 |---|---|---|---|

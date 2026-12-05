@@ -6,7 +6,7 @@ LLM portfolio: three small Python projects built on the Mistral API. Each projec
 Each project lives in its own folder:
 - `01-llm-lab/`: calling Mistral models and running controlled experiments
 - `02-rag-from-scratch/`: answering questions over documents with retrieval
-- `03-invoice-document-ai/`: turning invoices into validated structured data
+- `03-invoice-ocr-workflow/`: turning invoices into validated structured data
 
 ## Roles
 - Claude Code writes all code. Icarus does not write Python.
@@ -55,7 +55,7 @@ requirements.txt
 02-rag-from-scratch/
     README.md
     experiments.md
-03-invoice-document-ai/
+03-invoice-ocr-workflow/
     README.md
     experiments.md
 ```

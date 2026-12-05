@@ -1,5 +1,5 @@
 # generate_test_data.py
-# Goal: create the test data for Project 3 (invoice document AI).
+# Goal: create the test data for Project 3 (invoice OCR workflow).
 # It writes: purchase_orders.csv, 15 invoices (11 PDFs and 4 phone-style photos), and ground_truth.csv.
 # The invoices belong to Oskalyn Technik GmbH, the fictional company from Project 2.
 # Every number is written out in this file, so the answer key comes from the same data as the invoices.

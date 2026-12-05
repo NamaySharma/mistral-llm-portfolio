@@ -1,4 +1,4 @@
-# 03 - Invoice Document AI: From Supplier Invoice to Decision
+# 03 - Invoice OCR Workflow: From Supplier Invoice to Decision
 
 ## Objective
 
@@ -90,7 +90,7 @@ About 470 invoices a month still need a person, and that is the human-in-the-loo
 
 ## How to run
 
-From inside `03-invoice-document-ai`, run each step in order:
+From inside `03-invoice-ocr-workflow`, run each step in order:
 
 1. `python data/generate_test_data.py` makes the test purchase orders, invoices and answer keys.
 2. `python pipeline/01_ocr.py` reads every invoice, into `output/ocr/`.
