@@ -1,0 +1,14 @@
+po_number,supplier_name,supplier_vat,item_description,quantity,unit_price,net_total,order_date
+PO-2026-0101,Brandt & Lenz Metallwaren GmbH,DE284105937,"Steel brackets, type B",400,4.20,1680.00,2026-09-02
+PO-2026-0102,Nordwerk Elektrotechnik KG,DE301774562,Control cable (per metre),2000,0.85,1700.00,2026-09-05
+PO-2026-0103,Kessler Verpackung GmbH,DE177320684,"Cardboard shipping boxes, large",1500,0.62,930.00,2026-09-07
+PO-2026-0104,Altmark Industrieservice GmbH,DE209846133,"Maintenance visit, technician day",3,1150.00,3450.00,2026-09-09
+PO-2026-0105,Silbersee Logistik GmbH,DE254190871,"Pallet freight, regional",12,95.00,1140.00,2026-09-10
+PO-2026-0106,Hallenberg Schmiedetechnik GmbH,DE163508279,Forged drive shafts,120,68.00,8160.00,2026-09-12
+PO-2026-0107,Rheinfeld Sensortechnik GmbH,DE318065247,"Pressure sensor, model PS-40",250,52.40,13100.00,2026-09-14
+PO-2026-0108,Kolbenhof Maschinenbau GmbH,DE196452810,"Hydraulic pump, model HP-6",6,1850.00,11100.00,2026-09-15
+PO-2026-0109,Pelletier Composants SAS,FR44512806930,Connector housing set,3000,1.10,3300.00,2026-09-16
+PO-2026-0110,Quellmann Facility Services GmbH,DE241683507,"Cleaning service, per month",3,780.00,2340.00,2026-09-18
+PO-2026-0111,Bergwald IT-Dienste GmbH,DE372519846,"Docking station, dual monitor",40,245.00,9800.00,2026-09-21
+PO-2026-0112,Tannhof Büroservice GmbH,DE125937604,"Office chair, ergonomic",25,189.00,4725.00,2026-09-22
+PO-2026-0113,Westhof Reinigungsbedarf GmbH,DE487231560,Industrial cleaning concentrate,500,6.40,3200.00,2026-09-24
