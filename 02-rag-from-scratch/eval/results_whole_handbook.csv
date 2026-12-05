@@ -1,0 +1,47 @@
+id,question,model_answer,expected_answer,source_doc,input_tokens,output_tokens,cost,graded
+q01,I'm going to Berlin for a client meeting. What's the most the company will pay for a hotel room per night?,"The most the company will pay for a hotel room per night in Berlin is €131, including VAT. This is stated in the **Travel Policy (2026-10-01)** under section 5.2.
+
+**Document used:** travel-policy.md","€131 per night, including VAT, not including breakfast.",travel-policy.md,9731,59,0.00149505,"correct: Gives €131 for Berlin, matching the handbook, and cites travel-policy.md."
+q02,What is the daily meal allowance when I'm on a business trip in Germany?,The daily meal allowance when on a business trip in Germany is €28 per day. This is stated in the **Expenses Policy** (Document: expenses-policy.md).,"€28 per day. The daily limit covers breakfast, lunch and dinner together.",expenses-policy.md,9722,37,0.00148050,"correct: Gives €28 per day for Germany, matching expenses-policy.md."
+q03,How long do I have to submit an expense claim after coming back from a trip?,"You have 21 days after the end of the trip to submit an expense claim. Claims submitted later than 21 days are paid only if the line manager confirms in writing why the delay happened.
+
+**Document used:** expenses-policy.md",Within 21 days after the end of the trip.,expenses-policy.md,9723,50,0.00148845,"correct: Gives 21 days after the trip, matching expenses-policy.md."
+q04,"Who needs to approve a supplier invoice for €8,400 including VAT?","The Cost Centre Owner and the Finance Controller need to approve a supplier invoice for €8,400 including VAT.
+
+**Document used:** invoice-approval.md",Two approvals: the cost centre owner and the Finance Controller.,invoice-approval.md,9723,33,0.00147825,"correct: Names the cost centre owner and the Finance Controller for €8,400, matching invoice-approval.md."
+q05,Above what amount do I need a purchase order?,"A purchase order must be raised for any purchase over €250 excluding VAT. Purchases of €250 or less can be made with the company purchasing card.
+
+**Document used:** purchase-orders-supplier-onboarding.md",Any purchase over €250 excluding VAT.,purchase-orders-supplier-onboarding.md,9716,50,0.00148740,"correct: Gives over €250 excluding VAT, matching purchase-orders-supplier-onboarding.md."
+q06,"How many supplier quotes do I need for a purchase of €12,000?","You need three written quotes for a purchase of €12,000.
+
+**Document used:** purchase-orders-supplier-onboarding.md",Three written quotes.,purchase-orders-supplier-onboarding.md,9725,31,0.00147735,"correct: Gives three written quotes, matching the handbook."
+q07,How many days of paid annual leave does a full-time employee get each year?,"A full-time employee receives 29 working days of paid annual leave per year.
+
+**Document used:** leave-and-holidays.md",29 working days.,leave-and-holidays.md,9722,28,0.00147510,"correct: Gives 29 working days, matching leave-and-holidays.md."
+q08,How much is the monthly internet allowance for working from home?,The monthly internet allowance for working from home is €35. This is cited from the **Remote Work** document.,€35 per month.,remote-work.md,9718,25,0.00147270,"correct: Gives €35 per month, matching remote-work.md."
+q09,How often do I have to change my password?,"You must change your password every 100 days. The system will prompt you 10 days before the change is due.
+
+**Document used:** it-security-and-passwords.md",Every 100 days.,it-security-and-passwords.md,9716,38,0.00148020,"correct: Gives every 100 days, matching it-security-and-passwords.md."
+q10,How much training budget do I get each year?,"You get a training budget of €1,400 per calendar year. Unused budget does not carry over to the next year.
+
+**Document used:** training-budget.md","€1,400 per calendar year.",training-budget.md,9716,37,0.00147960,"correct: Gives €1,400 per calendar year, matching training-budget.md."
+q11,"Can I carry unused leave into next year, and until when do I have to use it?","Yes, you can carry over up to 6 days of unused leave into the next year, but only if your line manager agreed to the carry-over in the annual planning meeting in November. These carried-over days must be used by **31 March** of the following year, or they will be lost without payment. (Source: **leave-and-holidays.md**, section 3)","Yes, up to 6 days, if the line manager agreed the carry-over in the November planning meeting. The carried-over days must be used by 31 March.",leave-and-holidays.md,9725,80,0.00150675,"correct: Gives up to 6 days, the November agreement, and 31 March, all from leave-and-holidays.md."
+q12,Do I get any money for using my personal phone for work calls?,"Yes, you receive a mobile allowance of €22 per month, included in your pay slip under the line ""Mobile allowance."" This covers the cost of data and calls for work use.
+
+**Document used:** device-use.md","Yes, a mobile allowance of €22 per month, shown on the pay slip under the line 'Mobile allowance'.",device-use.md,9720,46,0.00148560,correct: Gives the €22 monthly mobile allowance from device-use.md.
+q13,What's the most the company pays for a hotel in Paris per night?,"The most the company pays for a hotel in Paris per night is €173, including VAT but not including breakfast. This is stated in the **Travel Policy** document.
+
+**Document used:** travel-policy.md","€173 per night, including VAT, not including breakfast.",travel-policy.md,9721,45,0.00148515,"correct: Gives €173 per night including VAT, excluding breakfast, matching travel-policy.md."
+q14,What's the most the company pays for meals in Paris in one day?,"The most the company pays for meals in Paris in one day is €37.50.
+
+**Document used:** expenses-policy.md","€37.50 per day, covering breakfast, lunch and dinner together.",expenses-policy.md,9721,29,0.00147555,"correct: Gives €37.50 per day for Paris, matching expenses-policy.md."
+q15,A colleague says the Paris hotel limit is €158 per night. Is that still correct?,"No, that is not correct. The Paris hotel limit is now €173 per night.
+
+**Document used:** travel-policy.md","No. The current limit is €173 per night. The €158 figure comes from the February 2023 travel policy, which was replaced.",travel-policy.md,9726,29,0.00147630,"correct: Says €158 is wrong and gives the current €173 limit, avoiding the replaced 2023 figure."
+q16,"How quickly do I have to report a lost company laptop, and to whom?","You must report a lost company laptop to the IT Service Desk within 4 hours. You can report by phone or through the self-service portal under ""Report a lost device.""
+
+**Document used:** device-use.md","Within 4 hours of noticing the loss, to the IT Service Desk.",device-use.md; it-security-and-passwords.md,9722,44,0.00148470,"correct: Gives the 4-hour limit and the IT Service Desk from device-use.md, which matches the overlapping document."
+q17,"What's the most the company will pay for one night in Paris, counting the hotel and a full day of meals together?","The company will pay up to €210.50 for one night in Paris, counting the hotel limit of €173 and the meal allowance of €37.50. This is based on the **Travel Policy (2026-10-01)** and **Expenses Policy**.",€210.50: €173 for the hotel plus €37.50 for meals.,travel-policy.md; expenses-policy.md,9731,67,0.00149985,"correct: Adds €173 and €37.50 to get €210.50, using both documents as the handbook requires."
+q18,Does Oskalyn have a parental leave policy?,The provided documents do not mention a parental leave policy.,Not in the documents,,9717,12,0.00146475,"correct: Says the documents do not mention a parental leave policy, which is correct."
+q19,Are pets allowed in the office?,"The provided documents do not mention anything about pets being allowed or not allowed in the office. Therefore, the answer is not in the documents.",Not in the documents,,9713,29,0.00147435,"correct: Says the answer is not in the documents, which is correct."
+q20,What bonus percentage do senior managers receive?,The documents do not specify bonus percentages for senior managers.,Not in the documents,,9714,12,0.00146430,"correct: Says the documents do not specify bonus percentages, which is correct."
