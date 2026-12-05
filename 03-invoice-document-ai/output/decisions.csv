@@ -1,0 +1,16 @@
+file_name,supplier_name,invoice_number,total_amount,decision,approval_band,failed_checks
+invoice_01.pdf,Brandt & Lenz Metallwaren GmbH,BL-26-1181,1999.2,approve,"1,501 to 12,000 euro: cost centre owner and Finance Controller",
+invoice_02.jpg,Kessler Verpackung GmbH,KV-26-0457,1106.7,approve,"Up to 1,500 euro: cost centre owner",
+invoice_03.pdf,Altmark Industrieservice GmbH,AI-2026-0912,4105.5,approve,"1,501 to 12,000 euro: cost centre owner and Finance Controller",
+invoice_04.pdf,Silbersee Logistik GmbH,SL-26-3308,1356.6,approve,"Up to 1,500 euro: cost centre owner",
+invoice_05.pdf,Rheinfeld Sensortechnik GmbH,RS-2026-0774,15589.0,approve,"12,001 to 60,000 euro: cost centre owner, Finance Controller and Head of Department",
+invoice_06.jpg,Quellmann Facility Services GmbH,QF-26-0231,2784.6,approve,"1,501 to 12,000 euro: cost centre owner and Finance Controller",
+invoice_07.pdf,Bergwald IT-Dienste GmbH,BW-26-5520,11662.0,approve,"1,501 to 12,000 euro: cost centre owner and Finance Controller",
+invoice_08.pdf,Westhof Reinigungsbedarf GmbH,WR-26-0093,3808.0,approve,"1,501 to 12,000 euro: cost centre owner and Finance Controller",
+invoice_09.jpg,Hallenberg Schmiedetechnik GmbH,HS-26-2290,9810.4,human_review,,"totals: net 8160.0 + VAT 1550.4 = 9710.4, but the total printed is 9810.4"
+invoice_10.pdf,Kolbenhof Maschinenbau GmbH,KM-26-0882,13098.0,human_review,,"vat_rate: VAT should be 2109.0 at 19% for DE, but the invoice shows 1998.0"
+invoice_11.pdf,Nordwerk Elektrotechnik KG,NE-26-1140,809.2,human_review,,po_unknown: purchase order PO-2026-0999 is not in the purchase order list
+invoice_12.pdf,Nordwerk Elektrotechnik KG,NE-26-1187,2261.0,human_review,,price: unit price 0.95 differs from PO-2026-0102 price 0.85 by more than the allowed 0.017; above_po: net 1900.0 is above the PO-2026-0102 total of 1700.00
+invoice_13.pdf,Kessler Verpackung GmbH,KV-26-0457,1106.7,human_review,,duplicate: same supplier and invoice number as an earlier invoice (KV-26-0457)
+invoice_14.jpg,Pelletier Composants SAS,PC-26-0615,3960.0,human_review,,po_missing: no purchase order number on the invoice
+invoice_15.pdf,Tannhof Büroservice GmbH,TB-26-7745,6072.57,human_review,,"quantity: invoice bills 27, but PO-2026-0112 allows 25; above_po: net 5103.0 is above the PO-2026-0112 total of 4725.00"
