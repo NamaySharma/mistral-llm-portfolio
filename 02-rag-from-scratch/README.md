@@ -84,6 +84,13 @@ The three not_in_docs questions (q18 to q20) test a related behaviour. The answe
 - **Multi-document:** a single search may return only one of the two needed documents. The test shows whether the system gathers enough context.
 - **Not in the documents:** a language model will often answer anyway. The test shows whether the system stays within what the documents say.
 
+## How to run
+
+1. Install the packages: `pip install -r requirements.txt` (from the main project folder).
+2. Make sure `.env` in the main project folder contains your `MISTRAL_API_KEY`.
+3. From inside `02-rag-from-scratch`, run `python rag/chunk_and_embed.py` once before running scenario 3. This creates `rag/chunks.json`, which is not committed to git.
+4. From inside `02-rag-from-scratch`, run the scenarios, for example `python scenarios/01_no_context.py` or `python scenarios/02_whole_handbook.py`.
+
 ## Results
 
 Results will be added here as experiments run. See [experiments.md](./experiments.md) for the log.
