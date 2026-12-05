@@ -1,3 +1,4 @@
 # ignore the files below:
 .env
-02-rag-from-scratch/rag/chunks.json__pycache__/
+02-rag-from-scratch/rag/chunks.json
+__pycache__/
