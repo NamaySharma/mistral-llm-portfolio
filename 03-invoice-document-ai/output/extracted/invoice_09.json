@@ -1,0 +1,19 @@
+{
+  "supplier_name": "Hallenberg Schmiedetechnik GmbH",
+  "supplier_vat_number": "DE163508279",
+  "invoice_number": "HS-26-2290",
+  "invoice_date": "2026-09-29",
+  "po_number": "PO-2026-0106",
+  "net_amount": 8160.0,
+  "vat_amount": 1550.4,
+  "total_amount": 9810.4,
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Forged drive shafts",
+      "quantity": 120,
+      "unit_price": 68.0,
+      "line_total": 8160.0
+    }
+  ]
+}

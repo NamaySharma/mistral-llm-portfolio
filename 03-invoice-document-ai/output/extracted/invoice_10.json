@@ -1,0 +1,19 @@
+{
+  "supplier_name": "Kolbenhof Maschinenbau GmbH",
+  "supplier_vat_number": "DE196452810",
+  "invoice_number": "KM-26-0882",
+  "invoice_date": "2026-09-30",
+  "po_number": "PO-2026-0108",
+  "net_amount": 11100.0,
+  "vat_amount": 1998.0,
+  "total_amount": 13098.0,
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Hydraulic pump, model HP-6",
+      "quantity": 6,
+      "unit_price": 1850.0,
+      "line_total": 11100.0
+    }
+  ]
+}

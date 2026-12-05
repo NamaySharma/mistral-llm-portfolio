@@ -1,0 +1,19 @@
+{
+  "supplier_name": "Silbersee Logistik GmbH",
+  "supplier_vat_number": "DE254190871",
+  "invoice_number": "SL-26-3308",
+  "invoice_date": "2026-09-19",
+  "po_number": "PO-2026-0105",
+  "net_amount": 1140.0,
+  "vat_amount": 216.6,
+  "total_amount": 1356.6,
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Pallet freight, regional",
+      "quantity": 12,
+      "unit_price": 95.0,
+      "line_total": 1140.0
+    }
+  ]
+}

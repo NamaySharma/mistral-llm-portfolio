@@ -1,0 +1,19 @@
+{
+  "supplier_name": "Bergwald IT-Dienste GmbH",
+  "supplier_vat_number": "DE372519846",
+  "invoice_number": "BW-26-5520",
+  "invoice_date": "2026-10-02",
+  "po_number": "PO-2026-0111",
+  "net_amount": 9800.0,
+  "vat_amount": 1862.0,
+  "total_amount": 11662.0,
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Docking station, dual monitor",
+      "quantity": 40,
+      "unit_price": 245.0,
+      "line_total": 9800.0
+    }
+  ]
+}

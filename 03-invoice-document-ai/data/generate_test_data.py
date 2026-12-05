@@ -29,6 +29,10 @@ INVOICE_DIR = os.path.join(DATA_DIR, "invoices")
 PO_PATH = os.path.join(DATA_DIR, "purchase_orders.csv")
 # Path to the answer key.
 GROUND_TRUTH_PATH = os.path.join(DATA_DIR, "ground_truth.csv")
+# Path to the line items answer key, one row per line item.
+LINES_PATH = os.path.join(DATA_DIR, "ground_truth_lines.csv")
+# The currency of every invoice in this test set.
+CURRENCY = "EUR"
 
 # The purchase orders: one row per purchase order.
 # Columns: po_number, supplier_name, supplier_vat, item_description, quantity, unit_price, net_total, order_date.
@@ -272,6 +276,7 @@ with open(PO_PATH, "w", newline="", encoding="utf-8") as po_file:
 
 # Make each invoice file, and collect the answer key rows.
 ground_truth_rows = []
+line_rows = []
 photo_count = 0
 for inv in INVOICES:
     path = os.path.join(INVOICE_DIR, inv["file"])
@@ -290,20 +295,31 @@ for inv in INVOICES:
     else:
         decision = "human_review"
 
-    # Add one answer key row for this invoice.
-    ground_truth_rows.append([inv["file"], inv["supplier"], inv["invoice_no"], inv["date"], inv["po"],
-                              inv["net"], inv["vat"], inv["total"], decision, approval_band(inv["total"]), inv["problem"]])
+    # Add one answer key row for this invoice. Every invoice is in euros.
+    ground_truth_rows.append([inv["file"], inv["supplier"], inv["supplier_vat"], inv["invoice_no"], inv["date"], inv["po"],
+                              inv["net"], inv["vat"], inv["total"], CURRENCY, decision, approval_band(inv["total"]), inv["problem"]])
+
+    # Add one row per line item, numbered from 1, for the line items answer key.
+    for line_number, line in enumerate(inv["lines"], start=1):
+        description, quantity, unit_price, line_total = line
+        line_rows.append([inv["file"], line_number, description, quantity, unit_price, line_total])
 
 # Write the answer key.
 with open(GROUND_TRUTH_PATH, "w", newline="", encoding="utf-8") as truth_file:
     writer = csv.writer(truth_file)
-    writer.writerow(["file_name", "supplier", "invoice_number", "invoice_date", "po_number", "net_amount", "vat_amount", "total",
-                     "expected_decision", "approval_band", "review_reason"])
+    writer.writerow(["file_name", "supplier", "supplier_vat_number", "invoice_number", "invoice_date", "po_number", "net_amount", "vat_amount", "total",
+                     "currency", "expected_decision", "approval_band", "review_reason"])
     writer.writerows(ground_truth_rows)
+
+# Write the line items answer key, one row per line item.
+with open(LINES_PATH, "w", newline="", encoding="utf-8") as lines_file:
+    writer = csv.writer(lines_file)
+    writer.writerow(["invoice_file", "line_number", "description", "quantity", "unit_price", "line_total"])
+    writer.writerows(line_rows)
 
 # Print a short summary.
 print("Purchase orders written:", len(PURCHASE_ORDERS))
 print("Invoices written:", len(INVOICES))
 print("Photo-style invoices:", photo_count)
-print("Expected approve:", sum(1 for row in ground_truth_rows if row[8] == "approve"))
-print("Expected human review:", sum(1 for row in ground_truth_rows if row[8] == "human_review"))
+print("Expected approve:", sum(1 for row in ground_truth_rows if row[10] == "approve"))
+print("Expected human review:", sum(1 for row in ground_truth_rows if row[10] == "human_review"))

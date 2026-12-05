@@ -1,0 +1,19 @@
+{
+  "supplier_name": "Quellmann Facility Services GmbH",
+  "supplier_vat_number": "DE241683507",
+  "invoice_number": "QF-26-0231",
+  "invoice_date": "2026-10-01",
+  "po_number": "PO-2026-0110",
+  "net_amount": 2340.0,
+  "vat_amount": 444.6,
+  "total_amount": 2784.6,
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Cleaning service, per month",
+      "quantity": 3,
+      "unit_price": 780.0,
+      "line_total": 2340.0
+    }
+  ]
+}

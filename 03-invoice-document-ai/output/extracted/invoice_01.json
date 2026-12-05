@@ -1,0 +1,19 @@
+{
+  "supplier_name": "Brandt & Lenz Metallwaren GmbH",
+  "supplier_vat_number": "DE284105937",
+  "invoice_number": "BL-26-1181",
+  "invoice_date": "2026-09-14",
+  "po_number": "PO-2026-0101",
+  "net_amount": 1680.0,
+  "vat_amount": 319.2,
+  "total_amount": 1999.2,
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Steel brackets, type B",
+      "quantity": 400,
+      "unit_price": 4.2,
+      "line_total": 1680.0
+    }
+  ]
+}

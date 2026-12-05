@@ -1,0 +1,19 @@
+{
+  "supplier_name": "Altmark Industrieservice GmbH",
+  "supplier_vat_number": "DE209846133",
+  "invoice_number": "AI-2026-0912",
+  "invoice_date": "2026-09-18",
+  "po_number": "PO-2026-0104",
+  "net_amount": 3450.0,
+  "vat_amount": 655.5,
+  "total_amount": 4105.5,
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Maintenance visit, technician day",
+      "quantity": 3,
+      "unit_price": 1150.0,
+      "line_total": 3450.0
+    }
+  ]
+}

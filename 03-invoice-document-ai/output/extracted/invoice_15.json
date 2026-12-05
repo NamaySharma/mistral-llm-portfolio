@@ -1,0 +1,19 @@
+{
+  "supplier_name": "Tannhof Büroservice GmbH",
+  "supplier_vat_number": "DE125937604",
+  "invoice_number": "TB-26-7745",
+  "invoice_date": "2026-10-08",
+  "po_number": "PO-2026-0112",
+  "net_amount": 5103.0,
+  "vat_amount": 969.57,
+  "total_amount": 6072.57,
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Office chair, ergonomic",
+      "quantity": 27,
+      "unit_price": 189.0,
+      "line_total": 5103.0
+    }
+  ]
+}

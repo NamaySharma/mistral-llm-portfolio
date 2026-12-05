@@ -1,0 +1,19 @@
+{
+  "supplier_name": "Nordwerk Elektrotechnik KG",
+  "supplier_vat_number": "DE301774562",
+  "invoice_number": "NE-26-1140",
+  "invoice_date": "2026-10-03",
+  "po_number": "PO-2026-0999",
+  "net_amount": 680.0,
+  "vat_amount": 129.2,
+  "total_amount": 809.2,
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Control cable (per metre)",
+      "quantity": 800,
+      "unit_price": 0.85,
+      "line_total": 680.0
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "supplier_name": "Kessler Verpackung GmbH",
+  "supplier_vat_number": "DE177320684",
+  "invoice_number": "KV-26-0457",
+  "invoice_date": "2026-09-16",
+  "po_number": "PO-2026-0103",
+  "net_amount": 930.0,
+  "vat_amount": 176.7,
+  "total_amount": 1106.7,
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Cardboard shipping boxes, large",
+      "quantity": 1500,
+      "unit_price": 0.62,
+      "line_total": 930.0
+    }
+  ]
+}

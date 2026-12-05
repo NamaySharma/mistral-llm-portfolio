@@ -1,0 +1,19 @@
+{
+  "supplier_name": "Westhof Reinigungsbedarf GmbH",
+  "supplier_vat_number": "DE487231560",
+  "invoice_number": "WR-26-0093",
+  "invoice_date": "2026-10-05",
+  "po_number": "PO-2026-0113",
+  "net_amount": 3200.0,
+  "vat_amount": 608.0,
+  "total_amount": 3808.0,
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Industrial cleaning concentrate",
+      "quantity": 500,
+      "unit_price": 6.4,
+      "line_total": 3200.0
+    }
+  ]
+}

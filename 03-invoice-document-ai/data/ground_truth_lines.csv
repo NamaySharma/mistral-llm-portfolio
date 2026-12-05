@@ -1,0 +1,16 @@
+invoice_file,line_number,description,quantity,unit_price,line_total
+invoice_01.pdf,1,"Steel brackets, type B",400,4.20,1680.00
+invoice_02.jpg,1,"Cardboard shipping boxes, large",1500,0.62,930.00
+invoice_03.pdf,1,"Maintenance visit, technician day",3,1150.00,3450.00
+invoice_04.pdf,1,"Pallet freight, regional",12,95.00,1140.00
+invoice_05.pdf,1,"Pressure sensor, model PS-40",250,52.40,13100.00
+invoice_06.jpg,1,"Cleaning service, per month",3,780.00,2340.00
+invoice_07.pdf,1,"Docking station, dual monitor",40,245.00,9800.00
+invoice_08.pdf,1,Industrial cleaning concentrate,500,6.40,3200.00
+invoice_09.jpg,1,Forged drive shafts,120,68.00,8160.00
+invoice_10.pdf,1,"Hydraulic pump, model HP-6",6,1850.00,11100.00
+invoice_11.pdf,1,Control cable (per metre),800,0.85,680.00
+invoice_12.pdf,1,Control cable (per metre),2000,0.95,1900.00
+invoice_13.pdf,1,"Cardboard shipping boxes, large",1500,0.62,930.00
+invoice_14.jpg,1,Connector housing set,3000,1.10,3300.00
+invoice_15.pdf,1,"Office chair, ergonomic",27,189.00,5103.00
