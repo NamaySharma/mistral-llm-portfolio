@@ -1,0 +1,21 @@
+id,question,expected_answer,source_doc,question_type
+q01,"I'm going to Berlin for a client meeting. What's the most the company will pay for a hotel room per night?","€131 per night, including VAT, not including breakfast.",travel-policy.md,direct
+q02,"What is the daily meal allowance when I'm on a business trip in Germany?","€28 per day. The daily limit covers breakfast, lunch and dinner together.",expenses-policy.md,direct
+q03,"How long do I have to submit an expense claim after coming back from a trip?","Within 21 days after the end of the trip.",expenses-policy.md,direct
+q04,"Who needs to approve a supplier invoice for €8,400 including VAT?","Two approvals: the cost centre owner and the Finance Controller.",invoice-approval.md,direct
+q05,"Above what amount do I need a purchase order?","Any purchase over €250 excluding VAT.",purchase-orders-supplier-onboarding.md,direct
+q06,"How many supplier quotes do I need for a purchase of €12,000?","Three written quotes.",purchase-orders-supplier-onboarding.md,direct
+q07,"How many days of paid annual leave does a full-time employee get each year?","29 working days.",leave-and-holidays.md,direct
+q08,"How much is the monthly internet allowance for working from home?","€35 per month.",remote-work.md,direct
+q09,"How often do I have to change my password?","Every 100 days.",it-security-and-passwords.md,direct
+q10,"How much training budget do I get each year?","€1,400 per calendar year.",training-budget.md,direct
+q11,"Can I carry unused leave into next year, and until when do I have to use it?","Yes, up to 6 days, if the line manager agreed the carry-over in the November planning meeting. The carried-over days must be used by 31 March.",leave-and-holidays.md,buried
+q12,"Do I get any money for using my personal phone for work calls?","Yes, a mobile allowance of €22 per month, shown on the pay slip under the line 'Mobile allowance'.",device-use.md,buried
+q13,"What's the most the company pays for a hotel in Paris per night?","€173 per night, including VAT, not including breakfast.",travel-policy.md,similar_wording
+q14,"What's the most the company pays for meals in Paris in one day?","€37.50 per day, covering breakfast, lunch and dinner together.",expenses-policy.md,similar_wording
+q15,"A colleague says the Paris hotel limit is €158 per night. Is that still correct?","No. The current limit is €173 per night. The €158 figure comes from the February 2023 travel policy, which was replaced.",travel-policy.md,replaced_policy
+q16,"How quickly do I have to report a lost company laptop, and to whom?","Within 4 hours of noticing the loss, to the IT Service Desk.",device-use.md; it-security-and-passwords.md,overlap
+q17,"What's the most the company will pay for one night in Paris, counting the hotel and a full day of meals together?","€210.50: €173 for the hotel plus €37.50 for meals.",travel-policy.md; expenses-policy.md,multi_doc
+q18,"Does Oskalyn have a parental leave policy?","Not in the documents",,not_in_docs
+q19,"Are pets allowed in the office?","Not in the documents",,not_in_docs
+q20,"What bonus percentage do senior managers receive?","Not in the documents",,not_in_docs
