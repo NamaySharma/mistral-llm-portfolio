@@ -1,7 +1,14 @@
 # Mistral LLM Portfolio
 
 ## Overview
-LLM-based projects highlighting core concepts in production AI —> built on the Mistral API (LLM basics, RAG, OCR workflows). Each project includes an experiments log and plain-language write-ups of what I learned, built step by step with Claude Code.
+LLM-based projects highlighting core concepts in production AI, built on the Mistral API (LLM basics, RAG, OCR workflows). Each project includes an experiments log and plain-language write-ups of what I learned, built step by step with Claude Code.
+
+**Part of one portfolio, in three steps**
+1. **Mistral LLM (this repo):** what a single model can do, and what it costs
+2. [n8n Automation Portfolio](https://github.com/NamaySharma/n8n-automation-portfolio): AI as one step inside a fixed workflow
+3. [Agentic Architecture](https://github.com/NamaySharma/agentic-architecture-portfolio): an agent with tools, rules and tests
+
+The same approach runs through all three: use AI only where something has to be read or judged, keep the rest in fixed steps, and say what doesn't work.
 
 ## Projects
 | # | Project | What it does | Concepts |
